@@ -1,20 +1,20 @@
 {
  "binance:BTCUSDT:1d": {
-  "score": -21,
+  "score": -31,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796169600,
   "patterns": []
  },
  "binance:ETHUSDT:1d": {
-  "score": -21,
+  "score": -31,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796169600,
   "patterns": []
  },
  "upbit:KRW-XRP:1d": {
-  "score": -19,
+  "score": -15,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796169600,
@@ -122,46 +122,46 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1796195226475,
+ "_fullAt": 1796198826568,
  "_trip": {
   "evening": "2026-12-01",
   "morning": "2026-12-02"
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 59,800  -21 매도 | TV 매도",
-   "px": 59800.05,
-   "at": 1796195225614
+   "line": "🔴 <b>BTCUSDT</b> 60,452  -31 매도 | TV 매도",
+   "px": 60451.58,
+   "at": 1796198825703
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,665  -21 매도 | TV 매도",
-   "px": 1665,
-   "at": 1796195225794
+   "line": "🔴 <b>ETHUSDT</b> 1,690  -31 매도 | TV 매도",
+   "px": 1689.73,
+   "at": 1796198825884
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,271  -19 매도 | TV 매도",
-   "px": 1271,
-   "at": 1796195226092
+   "line": "🔴 <b>KRW-XRP</b> 1,280  -15 매도 | TV 매도",
+   "px": 1280,
+   "at": 1796198826192
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 195,500  +14 중립 | TV 중립",
    "px": 195500,
-   "at": 1796195226202
+   "at": 1796198826306
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,291,000  +14 중립 | TV 중립",
    "px": 1291000,
-   "at": 1796195226286
+   "at": 1796198826392
   },
   "us:NVDA:1d": {
    "line": "🔴 <b>NVIDIA Corporation</b> 156.67  -30 매도 | TV 매도",
    "px": 156.6699981689453,
-   "at": 1796195226372
+   "at": 1796198826480
   },
   "us:QQQ:1d": {
    "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 670.01  -24 매도 | TV 중립",
    "px": 670.010009765625,
-   "at": 1796195226475
+   "at": 1796198826568
   }
  },
  "_fx": {
