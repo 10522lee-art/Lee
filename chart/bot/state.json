@@ -23,21 +23,21 @@
   "patterns": []
  },
  "kr:005930:1d": {
-  "score": 9,
+  "score": 14,
   "verdict": "중립",
   "tv": "중립",
-  "bar": 1796256000,
+  "bar": 1796169600,
   "patterns": []
  },
  "kr:000660:1d": {
-  "score": 4,
+  "score": 14,
   "verdict": "중립",
   "tv": "중립",
-  "bar": 1796256000,
+  "bar": 1796169600,
   "patterns": []
  },
  "us:NVDA:1d": {
-  "score": -36,
+  "score": -31,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796308200,
@@ -120,46 +120,46 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1796308664532,
+ "_fullAt": 1796310426007,
  "_trip": {
   "evening": "2026-12-02",
   "morning": "2026-12-03"
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 53,511  -41 매도 | TV 적극 매도",
-   "px": 53511.2,
-   "at": 1796308663685
+   "line": "🔴 <b>BTCUSDT</b> 52,656  -41 매도 | TV 적극 매도",
+   "px": 52656.25,
+   "at": 1796310425181
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,581  -37 매도 | TV 적극 매도",
-   "px": 1580.82,
-   "at": 1796308663856
+   "line": "🔴 <b>ETHUSDT</b> 1,569  -37 매도 | TV 적극 매도",
+   "px": 1569.33,
+   "at": 1796310425357
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,214  -15 매도 | TV 적극 매도",
-   "px": 1214,
-   "at": 1796308664077
+   "line": "🔴 <b>KRW-XRP</b> 1,195  -15 매도 | TV 적극 매도",
+   "px": 1195,
+   "at": 1796310425576
   },
   "kr:005930:1d": {
-   "line": "⚪ <b>삼성전자</b> 201,000  +9 중립 | TV 중립",
-   "px": 201000,
-   "at": 1796308664238
+   "line": "⚪ <b>삼성전자</b> 195,500  +14 중립 | TV 중립",
+   "px": 195500,
+   "at": 1796310425695
   },
   "kr:000660:1d": {
-   "line": "⚪ <b>SK하이닉스</b> 1,337,000  +4 중립 | TV 중립",
-   "px": 1337000,
-   "at": 1796308664327
+   "line": "⚪ <b>SK하이닉스</b> 1,291,000  +14 중립 | TV 중립",
+   "px": 1291000,
+   "at": 1796310425788
   },
   "us:NVDA:1d": {
-   "line": "🔴 <b>NVIDIA Corporation</b> 147.78  -36 매도 | TV 매도",
-   "px": 147.77999877929688,
-   "at": 1796308664434
+   "line": "🔴 <b>NVIDIA Corporation</b> 148.86  -31 매도 | TV 매도",
+   "px": 148.85679626464844,
+   "at": 1796310425903
   },
   "us:QQQ:1d": {
-   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 666.57  -5 중립 | TV 매도",
-   "px": 666.5700073242188,
-   "at": 1796308664529
+   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 667.47  -5 중립 | TV 매도",
+   "px": 667.469970703125,
+   "at": 1796310426007
   }
  },
  "_fx": {
