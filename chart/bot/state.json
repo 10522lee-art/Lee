@@ -1,7 +1,7 @@
 {
  "binance:BTCUSDT:1d": {
-  "score": -41,
-  "verdict": "매도",
+  "score": -54,
+  "verdict": "강력 매도",
   "tv": "적극 매도",
   "bar": 1796256000,
   "patterns": [
@@ -122,46 +122,46 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1796329053558,
+ "_fullAt": 1796332026783,
  "_trip": {
   "evening": "2026-12-03",
   "morning": "2026-12-03"
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 52,855  -41 매도 | TV 적극 매도",
-   "px": 52855.17,
-   "at": 1796329052605
+   "line": "🔴 <b>BTCUSDT</b> 52,125  -54 강력 매도 | TV 적극 매도",
+   "px": 52124.74,
+   "at": 1796332025872
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,614  -37 매도 | TV 적극 매도",
-   "px": 1613.69,
-   "at": 1796329052786
+   "line": "🔴 <b>ETHUSDT</b> 1,609  -37 매도 | TV 적극 매도",
+   "px": 1608.82,
+   "at": 1796332026054
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,175  -15 매도 | TV 적극 매도",
-   "px": 1175,
-   "at": 1796329053149
+   "line": "🔴 <b>KRW-XRP</b> 1,165  -15 매도 | TV 적극 매도",
+   "px": 1165,
+   "at": 1796332026382
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 195,500  +14 중립 | TV 중립",
    "px": 195500,
-   "at": 1796329053252
+   "at": 1796332026507
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,291,000  +14 중립 | TV 중립",
    "px": 1291000,
-   "at": 1796329053347
+   "at": 1796332026596
   },
   "us:NVDA:1d": {
-   "line": "🔴 <b>NVIDIA Corporation</b> 149.49  -31 매도 | TV 매도",
-   "px": 149.4949951171875,
-   "at": 1796329053427
+   "line": "🔴 <b>NVIDIA Corporation</b> 150.57  -31 매도 | TV 매도",
+   "px": 150.57000732421875,
+   "at": 1796332026689
   },
   "us:QQQ:1d": {
-   "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 671.96  -19 매도 | TV 중립",
-   "px": 671.9550170898438,
-   "at": 1796329053558
+   "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 672.16  -19 매도 | TV 중립",
+   "px": 672.1599731445312,
+   "at": 1796332026783
   }
  },
  "_fx": {
