@@ -9,7 +9,7 @@
   ]
  },
  "binance:ETHUSDT:1d": {
-  "score": -24,
+  "score": -19,
   "verdict": "매도",
   "tv": "적극 매도",
   "bar": 1796342400,
@@ -122,46 +122,46 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1796411222773,
+ "_fullAt": 1796414826279,
  "_trip": {
-  "evening": "2026-12-03",
+  "evening": "2026-12-04",
   "morning": "2026-12-04"
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 49,218  -46 매도 | TV 적극 매도",
-   "px": 49217.54,
-   "at": 1796411221792
+   "line": "🔴 <b>BTCUSDT</b> 48,492  -46 매도 | TV 적극 매도",
+   "px": 48492.05,
+   "at": 1796414825272
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,551  -24 매도 | TV 적극 매도",
-   "px": 1551.33,
-   "at": 1796411221946
+   "line": "🔴 <b>ETHUSDT</b> 1,535  -19 매도 | TV 적극 매도",
+   "px": 1535.41,
+   "at": 1796414825430
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,074  -19 매도 | TV 적극 매도",
-   "px": 1074,
-   "at": 1796411222246
+   "line": "🔴 <b>KRW-XRP</b> 1,058  -19 매도 | TV 적극 매도",
+   "px": 1058,
+   "at": 1796414825753
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 201,000  +9 중립 | TV 중립",
    "px": 201000,
-   "at": 1796411222432
+   "at": 1796414825918
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,337,000  +4 중립 | TV 중립",
    "px": 1337000,
-   "at": 1796411222549
+   "at": 1796414826046
   },
   "us:NVDA:1d": {
-   "line": "🔴 <b>NVIDIA Corporation</b> 138.98  -45 매도 | TV 매도",
-   "px": 138.97999572753906,
-   "at": 1796411222653
+   "line": "🔴 <b>NVIDIA Corporation</b> 138.00  -45 매도 | TV 매도",
+   "px": 138,
+   "at": 1796414826147
   },
   "us:QQQ:1d": {
-   "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 656.03  -37 매도 | TV 매도",
-   "px": 656.030029296875,
-   "at": 1796411222773
+   "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 653.79  -37 매도 | TV 매도",
+   "px": 653.7899780273438,
+   "at": 1796414826279
   }
  },
  "_fx": {
