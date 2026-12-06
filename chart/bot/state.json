@@ -1,6 +1,6 @@
 {
  "binance:BTCUSDT:1d": {
-  "score": -34,
+  "score": -33,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796515200,
@@ -9,14 +9,14 @@
   ]
  },
  "binance:ETHUSDT:1d": {
-  "score": -31,
+  "score": -35,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796515200,
   "patterns": []
  },
  "upbit:KRW-XRP:1d": {
-  "score": -19,
+  "score": -23,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1796515200,
@@ -122,46 +122,46 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1796562422470,
+ "_fullAt": 1796569626925,
  "_trip": {
   "evening": "2026-12-05",
   "morning": "2026-12-06"
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 46,626  -34 매도 | TV 매도",
-   "px": 46626.23,
-   "at": 1796562421506
+   "line": "🔴 <b>BTCUSDT</b> 45,948  -33 매도 | TV 매도",
+   "px": 45947.9,
+   "at": 1796569625553
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,436  -31 매도 | TV 매도",
-   "px": 1436.1,
-   "at": 1796562421664
+   "line": "🔴 <b>ETHUSDT</b> 1,423  -35 매도 | TV 매도",
+   "px": 1422.54,
+   "at": 1796569625711
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,072  -19 매도 | TV 매도",
-   "px": 1072,
-   "at": 1796562421931
+   "line": "🔴 <b>KRW-XRP</b> 1,057  -23 매도 | TV 매도",
+   "px": 1057,
+   "at": 1796569626178
   },
   "kr:005930:1d": {
    "line": "🔴 <b>삼성전자</b> 188,800  -21 매도 | TV 매도",
    "px": 188800,
-   "at": 1796562422174
+   "at": 1796569626511
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,253,000  -5 중립 | TV 중립",
    "px": 1253000,
-   "at": 1796562422289
+   "at": 1796569626673
   },
   "us:NVDA:1d": {
    "line": "🔴 <b>NVIDIA Corporation</b> 138.81  -45 매도 | TV 매도",
    "px": 138.80999755859375,
-   "at": 1796562422377
+   "at": 1796569626791
   },
   "us:QQQ:1d": {
    "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 654.41  -37 매도 | TV 매도",
    "px": 654.4099731445312,
-   "at": 1796562422470
+   "at": 1796569626925
   }
  },
  "_fx": {
