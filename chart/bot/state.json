@@ -25,14 +25,14 @@
  "kr:005930:1d": {
   "score": -19,
   "verdict": "매도",
-  "tv": "적극 매도",
+  "tv": "매도",
   "bar": 1796688000,
   "patterns": []
  },
  "kr:000660:1d": {
   "score": 0,
   "verdict": "중립",
-  "tv": "매도",
+  "tv": "중립",
   "bar": 1796688000,
   "patterns": []
  },
@@ -122,7 +122,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1796710026548,
+ "_fullAt": 1796713627311,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -130,39 +130,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 47,571  -34 매도 | TV 매도",
-   "px": 47570.92,
-   "at": 1796710025977
+   "line": "🔴 <b>BTCUSDT</b> 47,603  -34 매도 | TV 매도",
+   "px": 47602.7,
+   "at": 1796713626591
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,450  -23 매도 | TV 매도",
-   "px": 1450.31,
-   "at": 1796710026098
+   "line": "🔴 <b>ETHUSDT</b> 1,449  -23 매도 | TV 매도",
+   "px": 1449.46,
+   "at": 1796713626838
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,075  -27 매도 | TV 매도",
-   "px": 1075,
-   "at": 1796710026272
+   "line": "🔴 <b>KRW-XRP</b> 1,074  -27 매도 | TV 매도",
+   "px": 1074,
+   "at": 1796713627016
   },
   "kr:005930:1d": {
-   "line": "🔴 <b>삼성전자</b> 185,700  -19 매도 | TV 적극 매도",
-   "px": 185700,
-   "at": 1796710026360
+   "line": "🔴 <b>삼성전자</b> 187,000  -19 매도 | TV 매도",
+   "px": 187000,
+   "at": 1796713627105
   },
   "kr:000660:1d": {
-   "line": "⚪ <b>SK하이닉스</b> 1,250,000  0 중립 | TV 매도",
-   "px": 1250000,
-   "at": 1796710026425
+   "line": "⚪ <b>SK하이닉스</b> 1,270,000  0 중립 | TV 중립",
+   "px": 1270000,
+   "at": 1796713627185
   },
   "us:NVDA:1d": {
    "line": "🔴 <b>NVIDIA Corporation</b> 130.87  -31 매도 | TV 매도",
    "px": 130.8699951171875,
-   "at": 1796710026483
+   "at": 1796713627244
   },
   "us:QQQ:1d": {
    "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 644.16  -49 매도 | TV 매도",
    "px": 644.1599731445312,
-   "at": 1796710026548
+   "at": 1796713627311
   }
  },
  "_fx": {
