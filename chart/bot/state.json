@@ -16,14 +16,14 @@
   "patterns": []
  },
  "upbit:KRW-XRP:1d": {
-  "score": -36,
+  "score": -31,
   "verdict": "매도",
-  "tv": "적극 매도",
+  "tv": "매도",
   "bar": 1797292800,
   "patterns": []
  },
  "kr:005930:1d": {
-  "score": -10,
+  "score": -9,
   "verdict": "중립",
   "tv": "매도",
   "bar": 1797292800,
@@ -120,7 +120,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1797296826503,
+ "_fullAt": 1797300422601,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -128,39 +128,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 45,537  -41 매도 | TV 매도",
-   "px": 45536.62,
-   "at": 1797296825818
+   "line": "🔴 <b>BTCUSDT</b> 45,725  -41 매도 | TV 매도",
+   "px": 45725.08,
+   "at": 1797300421991
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,387  -31 매도 | TV 매도",
-   "px": 1387.35,
-   "at": 1797296825942
+   "line": "🔴 <b>ETHUSDT</b> 1,394  -31 매도 | TV 매도",
+   "px": 1393.68,
+   "at": 1797300422112
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,008  -36 매도 | TV 적극 매도",
-   "px": 1008,
-   "at": 1797296826108
+   "line": "🔴 <b>KRW-XRP</b> 1,014  -31 매도 | TV 매도",
+   "px": 1014,
+   "at": 1797300422281
   },
   "kr:005930:1d": {
-   "line": "⚪ <b>삼성전자</b> 174,500  -10 중립 | TV 매도",
-   "px": 174500,
-   "at": 1797296826298
+   "line": "⚪ <b>삼성전자</b> 172,400  -9 중립 | TV 매도",
+   "px": 172400,
+   "at": 1797300422385
   },
   "kr:000660:1d": {
-   "line": "⚪ <b>SK하이닉스</b> 1,150,000  -7 중립 | TV 매도",
-   "px": 1150000,
-   "at": 1797296826377
+   "line": "⚪ <b>SK하이닉스</b> 1,138,000  -7 중립 | TV 매도",
+   "px": 1138000,
+   "at": 1797300422452
   },
   "us:NVDA:1d": {
    "line": "🔴 <b>NVIDIA Corporation</b> 127.53  -45 매도 | TV 매도",
    "px": 127.52999877929688,
-   "at": 1797296826438
+   "at": 1797300422524
   },
   "us:QQQ:1d": {
    "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 640.57  -35 매도 | TV 매도",
    "px": 640.5700073242188,
-   "at": 1797296826502
+   "at": 1797300422601
   }
  },
  "_fx": {
