@@ -9,16 +9,16 @@
   ]
  },
  "binance:ETHUSDT:1d": {
-  "score": -23,
+  "score": -31,
   "verdict": "매도",
   "tv": "매도",
   "bar": 1797292800,
   "patterns": []
  },
  "upbit:KRW-XRP:1d": {
-  "score": -36,
+  "score": -31,
   "verdict": "매도",
-  "tv": "적극 매도",
+  "tv": "매도",
   "bar": 1797292800,
   "patterns": []
  },
@@ -120,7 +120,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1797322026117,
+ "_fullAt": 1797328319588,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -128,39 +128,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 44,144  -45 매도 | TV 매도",
-   "px": 44144.39,
-   "at": 1797322025211
+   "line": "🔴 <b>BTCUSDT</b> 44,830  -45 매도 | TV 매도",
+   "px": 44830.15,
+   "at": 1797328318315
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,365  -23 매도 | TV 매도",
-   "px": 1364.84,
-   "at": 1797322025378
+   "line": "🔴 <b>ETHUSDT</b> 1,373  -31 매도 | TV 매도",
+   "px": 1373.16,
+   "at": 1797328318452
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 999.00  -36 매도 | TV 적극 매도",
-   "px": 999,
-   "at": 1797322025768
+   "line": "🔴 <b>KRW-XRP</b> 1,010  -31 매도 | TV 매도",
+   "px": 1010,
+   "at": 1797328319021
   },
   "kr:005930:1d": {
    "line": "🔴 <b>삼성전자</b> 171,700  -21 매도 | TV 적극 매도",
    "px": 171700,
-   "at": 1797322025851
+   "at": 1797328319273
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,155,000  -7 중립 | TV 매도",
    "px": 1155000,
-   "at": 1797322025929
+   "at": 1797328319379
   },
   "us:NVDA:1d": {
    "line": "🔴 <b>NVIDIA Corporation</b> 123.62  -50 강력 매도 | TV 적극 매도",
    "px": 123.62000274658203,
-   "at": 1797322026036
+   "at": 1797328319473
   },
   "us:QQQ:1d": {
    "line": "🔴 <b>Invesco QQQ Trust, Series 1</b> 631.80  -22 매도 | TV 매도",
    "px": 631.7999877929688,
-   "at": 1797322026117
+   "at": 1797328319588
   }
  },
  "_fx": {
