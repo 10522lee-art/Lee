@@ -37,7 +37,7 @@
  "us:NVDA:1d": {
   "score": -1,
   "verdict": "중립",
-  "tv": "중립",
+  "tv": "매도",
   "bar": 1797863400,
   "patterns": []
  },
@@ -118,7 +118,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1797880026633,
+ "_fullAt": 1797883622677,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -126,39 +126,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 44,787  -45 매도 | TV 매도",
-   "px": 44787.06,
-   "at": 1797880026009
+   "line": "🔴 <b>BTCUSDT</b> 44,782  -45 매도 | TV 매도",
+   "px": 44782,
+   "at": 1797883622066
   },
   "binance:ETHUSDT:1d": {
    "line": "🔴 <b>ETHUSDT</b> 1,477  -33 매도 | TV 매도",
-   "px": 1477.01,
-   "at": 1797880026130
+   "px": 1476.96,
+   "at": 1797883622186
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,018  -37 매도 | TV 매도",
-   "px": 1018,
-   "at": 1797880026327
+   "line": "🔴 <b>KRW-XRP</b> 1,019  -37 매도 | TV 매도",
+   "px": 1019,
+   "at": 1797883622388
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 178,100  -5 중립 | TV 매도",
    "px": 178100,
-   "at": 1797880026424
+   "at": 1797883622470
   },
   "kr:000660:1d": {
    "line": "🟢 <b>SK하이닉스</b> 1,225,000  +18 매수 | TV 중립",
    "px": 1225000,
-   "at": 1797880026502
+   "at": 1797883622543
   },
   "us:NVDA:1d": {
-   "line": "⚪ <b>NVIDIA Corporation</b> 141.07  -1 중립 | TV 중립",
-   "px": 141.0749969482422,
-   "at": 1797880026559
+   "line": "⚪ <b>NVIDIA Corporation</b> 140.68  -1 중립 | TV 매도",
+   "px": 140.67999267578125,
+   "at": 1797883622608
   },
   "us:QQQ:1d": {
-   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 675.69  +14 중립 | TV 매수",
-   "px": 675.6900024414062,
-   "at": 1797880026633
+   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 676.36  +14 중립 | TV 매수",
+   "px": 676.3599853515625,
+   "at": 1797883622677
   }
  },
  "_fx": {
