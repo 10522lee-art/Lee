@@ -21,17 +21,17 @@
   "patterns": []
  },
  "kr:005930:1d": {
-  "score": -5,
+  "score": 11,
   "verdict": "중립",
-  "tv": "매도",
-  "bar": 1797552000,
+  "tv": "중립",
+  "bar": 1797811200,
   "patterns": []
  },
  "kr:000660:1d": {
-  "score": 18,
+  "score": 19,
   "verdict": "매수",
-  "tv": "중립",
-  "bar": 1797552000,
+  "tv": "매수",
+  "bar": 1797811200,
   "patterns": []
  },
  "us:NVDA:1d": {
@@ -118,7 +118,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1797887222759,
+ "_fullAt": 1797890825030,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -126,39 +126,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 44,915  -45 매도 | TV 매도",
-   "px": 44915.28,
-   "at": 1797887222163
+   "line": "🔴 <b>BTCUSDT</b> 44,990  -45 매도 | TV 매도",
+   "px": 44990.21,
+   "at": 1797890824391
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,477  -33 매도 | TV 매도",
-   "px": 1476.74,
-   "at": 1797887222285
+   "line": "🔴 <b>ETHUSDT</b> 1,479  -33 매도 | TV 매도",
+   "px": 1478.53,
+   "at": 1797890824514
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,018  -37 매도 | TV 매도",
-   "px": 1018,
-   "at": 1797887222471
+   "line": "🔴 <b>KRW-XRP</b> 1,024  -37 매도 | TV 매도",
+   "px": 1024,
+   "at": 1797890824696
   },
   "kr:005930:1d": {
-   "line": "⚪ <b>삼성전자</b> 178,100  -5 중립 | TV 매도",
-   "px": 178100,
-   "at": 1797887222554
+   "line": "⚪ <b>삼성전자</b> 185,600  +11 중립 | TV 중립",
+   "px": 185600,
+   "at": 1797890824810
   },
   "kr:000660:1d": {
-   "line": "🟢 <b>SK하이닉스</b> 1,225,000  +18 매수 | TV 중립",
-   "px": 1225000,
-   "at": 1797887222636
+   "line": "🟢 <b>SK하이닉스</b> 1,247,000  +19 매수 | TV 매수",
+   "px": 1247000,
+   "at": 1797890824888
   },
   "us:NVDA:1d": {
    "line": "⚪ <b>NVIDIA Corporation</b> 141.44  -1 중립 | TV 중립",
    "px": 141.44000244140625,
-   "at": 1797887222697
+   "at": 1797890824963
   },
   "us:QQQ:1d": {
    "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 677.99  +14 중립 | TV 매수",
    "px": 677.989990234375,
-   "at": 1797887222759
+   "at": 1797890825030
   }
  },
  "_fx": {
