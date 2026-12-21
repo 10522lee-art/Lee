@@ -28,9 +28,9 @@
   "patterns": []
  },
  "kr:000660:1d": {
-  "score": 6,
-  "verdict": "중립",
-  "tv": "매도",
+  "score": 19,
+  "verdict": "매수",
+  "tv": "중립",
   "bar": 1797811200,
   "patterns": []
  },
@@ -118,7 +118,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1797817795786,
+ "_fullAt": 1797818822819,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -126,39 +126,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "🔴 <b>BTCUSDT</b> 45,976  -40 매도 | TV 매도",
-   "px": 45976.24,
-   "at": 1797817794602
+   "line": "🔴 <b>BTCUSDT</b> 45,916  -40 매도 | TV 매도",
+   "px": 45916.2,
+   "at": 1797818821750
   },
   "binance:ETHUSDT:1d": {
-   "line": "🔴 <b>ETHUSDT</b> 1,517  -33 매도 | TV 매도",
-   "px": 1516.73,
-   "at": 1797817794738
+   "line": "🔴 <b>ETHUSDT</b> 1,512  -33 매도 | TV 매도",
+   "px": 1511.86,
+   "at": 1797818821888
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,043  -37 매도 | TV 매도",
-   "px": 1043,
-   "at": 1797817794989
+   "line": "🔴 <b>KRW-XRP</b> 1,044  -37 매도 | TV 매도",
+   "px": 1044,
+   "at": 1797818822274
   },
   "kr:005930:1d": {
-   "line": "⚪ <b>삼성전자</b> 178,300  -6 중립 | TV 매도",
-   "px": 178300,
-   "at": 1797817795336
+   "line": "⚪ <b>삼성전자</b> 178,800  -6 중립 | TV 매도",
+   "px": 178800,
+   "at": 1797818822460
   },
   "kr:000660:1d": {
-   "line": "⚪ <b>SK하이닉스</b> 1,211,000  +6 중립 | TV 매도",
-   "px": 1211000,
-   "at": 1797817795540
+   "line": "🟢 <b>SK하이닉스</b> 1,222,000  +19 매수 | TV 중립",
+   "px": 1222000,
+   "at": 1797818822581
   },
   "us:NVDA:1d": {
    "line": "⚪ <b>NVIDIA Corporation</b> 141.22  -10 중립 | TV 중립",
    "px": 141.22000122070312,
-   "at": 1797817795667
+   "at": 1797818822713
   },
   "us:QQQ:1d": {
    "line": "🟢 <b>Invesco QQQ Trust, Series 1</b> 677.90  +24 매수 | TV 매수",
    "px": 677.9000244140625,
-   "at": 1797817795786
+   "at": 1797818822819
   }
  },
  "_fx": {
