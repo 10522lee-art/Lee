@@ -1,14 +1,14 @@
 {
  "binance:BTCUSDT:1d": {
-  "score": 6,
+  "score": -2,
   "verdict": "중립",
   "tv": "중립",
   "bar": 1798156800,
   "patterns": []
  },
  "binance:ETHUSDT:1d": {
-  "score": 12,
-  "verdict": "중립",
+  "score": 23,
+  "verdict": "매수",
   "tv": "매수",
   "bar": 1798156800,
   "patterns": [
@@ -16,7 +16,7 @@
   ]
  },
  "upbit:KRW-XRP:1d": {
-  "score": 4,
+  "score": 7,
   "verdict": "중립",
   "tv": "중립",
   "bar": 1798156800,
@@ -120,7 +120,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1798232825613,
+ "_fullAt": 1798236426291,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -128,39 +128,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "⚪ <b>BTCUSDT</b> 49,433  +6 중립 | TV 중립",
-   "px": 49432.81,
-   "at": 1798232824886
+   "line": "⚪ <b>BTCUSDT</b> 50,134  -2 중립 | TV 중립",
+   "px": 50134.44,
+   "at": 1798236425351
   },
   "binance:ETHUSDT:1d": {
-   "line": "⚪ <b>ETHUSDT</b> 1,575  +12 중립 | TV 매수",
-   "px": 1574.64,
-   "at": 1798232825063
+   "line": "🟢 <b>ETHUSDT</b> 1,599  +23 매수 | TV 매수",
+   "px": 1598.92,
+   "at": 1798236425523
   },
   "upbit:KRW-XRP:1d": {
-   "line": "⚪ <b>KRW-XRP</b> 1,098  +4 중립 | TV 중립",
-   "px": 1098,
-   "at": 1798232825271
+   "line": "⚪ <b>KRW-XRP</b> 1,110  +7 중립 | TV 중립",
+   "px": 1110,
+   "at": 1798236425910
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 183,700  -1 중립 | TV 매도",
    "px": 183700,
-   "at": 1798232825366
+   "at": 1798236426051
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,178,000  -11 중립 | TV 매도",
    "px": 1178000,
-   "at": 1798232825457
+   "at": 1798236426153
   },
   "us:NVDA:1d": {
    "line": "⚪ <b>NVIDIA Corporation</b> 141.83  +10 중립 | TV 중립",
    "px": 141.8300018310547,
-   "at": 1798232825521
+   "at": 1798236426219
   },
   "us:QQQ:1d": {
    "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 680.84  +1 중립 | TV 매수",
    "px": 680.8400268554688,
-   "at": 1798232825613
+   "at": 1798236426291
   }
  },
  "_fx": {
