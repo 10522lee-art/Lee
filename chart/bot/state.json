@@ -1,13 +1,13 @@
 {
  "binance:BTCUSDT:1d": {
-  "score": -7,
+  "score": 6,
   "verdict": "중립",
   "tv": "중립",
   "bar": 1798156800,
   "patterns": []
  },
  "binance:ETHUSDT:1d": {
-  "score": 22,
+  "score": 23,
   "verdict": "매수",
   "tv": "매수",
   "bar": 1798156800,
@@ -16,7 +16,7 @@
   ]
  },
  "upbit:KRW-XRP:1d": {
-  "score": 7,
+  "score": 12,
   "verdict": "중립",
   "tv": "중립",
   "bar": 1798156800,
@@ -120,7 +120,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1798200422814,
+ "_fullAt": 1798204025008,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -128,39 +128,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "⚪ <b>BTCUSDT</b> 50,378  -7 중립 | TV 중립",
-   "px": 50377.5,
-   "at": 1798200421774
+   "line": "⚪ <b>BTCUSDT</b> 49,899  +6 중립 | TV 중립",
+   "px": 49899.28,
+   "at": 1798204024020
   },
   "binance:ETHUSDT:1d": {
-   "line": "🟢 <b>ETHUSDT</b> 1,614  +22 매수 | TV 매수",
-   "px": 1613.78,
-   "at": 1798200421932
+   "line": "🟢 <b>ETHUSDT</b> 1,596  +23 매수 | TV 매수",
+   "px": 1596.03,
+   "at": 1798204024177
   },
   "upbit:KRW-XRP:1d": {
-   "line": "⚪ <b>KRW-XRP</b> 1,121  +7 중립 | TV 중립",
-   "px": 1121,
-   "at": 1798200422192
+   "line": "⚪ <b>KRW-XRP</b> 1,108  +12 중립 | TV 중립",
+   "px": 1108,
+   "at": 1798204024463
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 183,700  -1 중립 | TV 매도",
    "px": 183700,
-   "at": 1798200422430
+   "at": 1798204024680
   },
   "kr:000660:1d": {
    "line": "⚪ <b>SK하이닉스</b> 1,178,000  -11 중립 | TV 매도",
    "px": 1178000,
-   "at": 1798200422551
+   "at": 1798204024805
   },
   "us:NVDA:1d": {
    "line": "⚪ <b>NVIDIA Corporation</b> 141.83  +10 중립 | TV 중립",
    "px": 141.8300018310547,
-   "at": 1798200422692
+   "at": 1798204024893
   },
   "us:QQQ:1d": {
    "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 680.84  +1 중립 | TV 매수",
    "px": 680.8400268554688,
-   "at": 1798200422814
+   "at": 1798204025008
   }
  },
  "_fx": {
