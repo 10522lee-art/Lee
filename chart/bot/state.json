@@ -7,7 +7,7 @@
   "patterns": []
  },
  "binance:ETHUSDT:1d": {
-  "score": -5,
+  "score": -9,
   "verdict": "중립",
   "tv": "매도",
   "bar": 1798502400,
@@ -118,7 +118,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1798572607495,
+ "_fullAt": 1798574826907,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -126,39 +126,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "⚪ <b>BTCUSDT</b> 47,800  -9 중립 | TV 매도",
-   "px": 47799.96,
-   "at": 1798572606543
+   "line": "⚪ <b>BTCUSDT</b> 47,968  -9 중립 | TV 매도",
+   "px": 47967.83,
+   "at": 1798574825978
   },
   "binance:ETHUSDT:1d": {
-   "line": "⚪ <b>ETHUSDT</b> 1,528  -5 중립 | TV 매도",
-   "px": 1528.35,
-   "at": 1798572606728
+   "line": "⚪ <b>ETHUSDT</b> 1,535  -9 중립 | TV 매도",
+   "px": 1534.82,
+   "at": 1798574826163
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,007  -30 매도 | TV 적극 매도",
-   "px": 1007,
-   "at": 1798572607044
+   "line": "🔴 <b>KRW-XRP</b> 1,012  -30 매도 | TV 적극 매도",
+   "px": 1012,
+   "at": 1798574826494
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 178,700  -9 중립 | TV 매도",
    "px": 178700,
-   "at": 1798572607226
+   "at": 1798574826618
   },
   "kr:000660:1d": {
    "line": "🔴 <b>SK하이닉스</b> 1,134,000  -35 매도 | TV 적극 매도",
    "px": 1134000,
-   "at": 1798572607328
+   "at": 1798574826735
   },
   "us:NVDA:1d": {
-   "line": "⚪ <b>NVIDIA Corporation</b> 139.52  +2 중립 | TV 매도",
-   "px": 139.52000427246094,
-   "at": 1798572607410
+   "line": "⚪ <b>NVIDIA Corporation</b> 139.90  +2 중립 | TV 매도",
+   "px": 139.89999389648438,
+   "at": 1798574826822
   },
   "us:QQQ:1d": {
-   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 673.42  +3 중립 | TV 중립",
-   "px": 673.4199829101562,
-   "at": 1798572607495
+   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 674.43  +3 중립 | TV 중립",
+   "px": 674.4321899414062,
+   "at": 1798574826907
   }
  },
  "_fx": {
