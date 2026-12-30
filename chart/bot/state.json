@@ -30,9 +30,9 @@
   "patterns": []
  },
  "kr:000660:1d": {
-  "score": -26,
+  "score": -19,
   "verdict": "매도",
-  "tv": "적극 매도",
+  "tv": "매도",
   "bar": 1798588800,
   "patterns": []
  },
@@ -120,7 +120,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1798610826842,
+ "_fullAt": 1798613402335,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -128,39 +128,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "⚪ <b>BTCUSDT</b> 48,782  -5 중립 | TV 중립",
-   "px": 48781.69,
-   "at": 1798610826209
+   "line": "⚪ <b>BTCUSDT</b> 48,652  -5 중립 | TV 중립",
+   "px": 48651.67,
+   "at": 1798613401107
   },
   "binance:ETHUSDT:1d": {
-   "line": "⚪ <b>ETHUSDT</b> 1,577  +14 중립 | TV 매수",
-   "px": 1576.9,
-   "at": 1798610826331
+   "line": "⚪ <b>ETHUSDT</b> 1,572  +14 중립 | TV 매수",
+   "px": 1571.79,
+   "at": 1798613401603
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,020  -22 매도 | TV 매도",
-   "px": 1020,
-   "at": 1798610826543
+   "line": "🔴 <b>KRW-XRP</b> 1,015  -22 매도 | TV 매도",
+   "px": 1015,
+   "at": 1798613401890
   },
   "kr:005930:1d": {
-   "line": "🔴 <b>삼성전자</b> 175,900  -19 매도 | TV 적극 매도",
-   "px": 175900,
-   "at": 1798610826648
+   "line": "🔴 <b>삼성전자</b> 176,900  -19 매도 | TV 적극 매도",
+   "px": 176900,
+   "at": 1798613402057
   },
   "kr:000660:1d": {
-   "line": "🔴 <b>SK하이닉스</b> 1,118,000  -26 매도 | TV 적극 매도",
-   "px": 1118000,
-   "at": 1798610826717
+   "line": "🔴 <b>SK하이닉스</b> 1,131,000  -19 매도 | TV 매도",
+   "px": 1131000,
+   "at": 1798613402154
   },
   "us:NVDA:1d": {
    "line": "⚪ <b>NVIDIA Corporation</b> 140.11  +2 중립 | TV 매도",
    "px": 140.11000061035156,
-   "at": 1798610826780
+   "at": 1798613402238
   },
   "us:QQQ:1d": {
    "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 674.72  +3 중립 | TV 중립",
    "px": 674.719970703125,
-   "at": 1798610826842
+   "at": 1798613402335
   }
  },
  "_fx": {
