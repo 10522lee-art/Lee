@@ -9,7 +9,7 @@
  "binance:ETHUSDT:1d": {
   "score": 14,
   "verdict": "중립",
-  "tv": "매수",
+  "tv": "중립",
   "bar": 1798588800,
   "patterns": [
    "이중바닥"
@@ -120,7 +120,7 @@
  "_watches": [],
  "_alerts": [],
  "_menu": "help,brief,alert,alerts,unalert,watch,watches,unwatch,weather,city,now,summary,status,list,add,remove,paper,tf,dash,trip,today,spent,undo,check,done,won,budget,export",
- "_fullAt": 1798646826020,
+ "_fullAt": 1798650426187,
  "_trip": {
   "evening": "2026-12-06",
   "morning": "2026-12-06",
@@ -128,39 +128,39 @@
  },
  "_rows": {
   "binance:BTCUSDT:1d": {
-   "line": "⚪ <b>BTCUSDT</b> 48,944  -5 중립 | TV 중립",
-   "px": 48944.34,
-   "at": 1798646825102
+   "line": "⚪ <b>BTCUSDT</b> 48,646  -5 중립 | TV 중립",
+   "px": 48645.81,
+   "at": 1798650425218
   },
   "binance:ETHUSDT:1d": {
-   "line": "⚪ <b>ETHUSDT</b> 1,578  +14 중립 | TV 매수",
-   "px": 1578.15,
-   "at": 1798646825285
+   "line": "⚪ <b>ETHUSDT</b> 1,567  +14 중립 | TV 중립",
+   "px": 1567.39,
+   "at": 1798650425410
   },
   "upbit:KRW-XRP:1d": {
-   "line": "🔴 <b>KRW-XRP</b> 1,009  -30 매도 | TV 매도",
-   "px": 1009,
-   "at": 1798646825578
+   "line": "🔴 <b>KRW-XRP</b> 1,006  -30 매도 | TV 매도",
+   "px": 1006,
+   "at": 1798650425677
   },
   "kr:005930:1d": {
    "line": "⚪ <b>삼성전자</b> 181,100  -1 중립 | TV 매도",
    "px": 181100,
-   "at": 1798646825692
+   "at": 1798650425794
   },
   "kr:000660:1d": {
    "line": "🔴 <b>SK하이닉스</b> 1,157,000  -27 매도 | TV 적극 매도",
    "px": 1157000,
-   "at": 1798646825799
+   "at": 1798650425933
   },
   "us:NVDA:1d": {
-   "line": "⚪ <b>NVIDIA Corporation</b> 137.55  -6 중립 | TV 매도",
-   "px": 137.5500030517578,
-   "at": 1798646825888
+   "line": "⚪ <b>NVIDIA Corporation</b> 136.80  -6 중립 | TV 매도",
+   "px": 136.80499267578125,
+   "at": 1798650426082
   },
   "us:QQQ:1d": {
-   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 672.33  +7 중립 | TV 중립",
-   "px": 672.3300170898438,
-   "at": 1798646826020
+   "line": "⚪ <b>Invesco QQQ Trust, Series 1</b> 670.72  +7 중립 | TV 중립",
+   "px": 670.719970703125,
+   "at": 1798650426187
   }
  },
  "_fx": {
